@@ -13,17 +13,34 @@ The selected facial parameters from a head shape are copied into a body shape. T
 
 ## Installation
 
-From the repository root:
+From the repository root, create and activate a virtual environment:
 
 ```bash
-python3 -m pip install -e .
+python3 -m venv .venv
+source .venv/bin/activate
 ```
 
-For testing:
+On Windows PowerShell:
 
 ```bash
-python3 -m pip install -e '.[test]'
+py -3 -m venv .venv
+.venv\Scripts\Activate.ps1
 ```
+
+Then install Shape Merge:
+
+```bash
+python -m pip install -e .
+```
+
+To install Shape Merge with the test dependencies, use:
+
+```bash
+python -m pip install -e '.[test]'
+```
+
+Keep the virtual environment activated while running `shape-merge`,
+`shape-merge-cli`, or the tests. The `.venv/` directory is ignored by Git.
 
 ## Graphical interface
 
