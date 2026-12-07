@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shape-merge"
+version = "0.1.0"
+description = "Combine Second Life shape XML files"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["PySide6"]
+
+[project.optional-dependencies]
+test = ["pytest", "pytest-qt"]
+
+[project.scripts]
+shape-merge = "shape_merge.ui:main"
+shape-merge-cli = "shape_merge.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Generated shape files
+Combined*.xml
+*-combined.xml
+
+# Local test shape inputs
+/tests/fixtures/head.xml
+/tests/fixtures/body.xml
